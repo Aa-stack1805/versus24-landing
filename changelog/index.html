@@ -39,6 +39,9 @@
     font-variation-settings: 'wdth' 100; line-height: 1.12; letter-spacing: -0.028em; }
   .release ul { margin: 0; padding-left: var(--s-3); }
   .release li { color: var(--ink-body); padding: 4px 0; max-width: 68ch; }
+  .release-intro { color: var(--ink-body); max-width: 68ch; margin: 0 0 var(--s-2); }
+  .release h3 { font-family: var(--font-mono); font-size: 12px; font-weight: 500; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--ink-muted); margin: var(--s-3) 0 var(--s-1); }
 </style>
 <script type="application/ld+json">
 {
@@ -129,7 +132,7 @@
         <li>Imports from Strava, Hevy, Strong, Fitbod, Garmin</li>
         <li>Apple Watch native combat timer + live HR</li>
       </ul>
-      <p style="color:var(--ink-muted);margin-top:var(--s-2);font-size:13.5px;max-width:68ch">Readiness was rebuilt in v1.2, which took training load out of the score, and v1.3 brought it back as a spike term rather than a measure of effort. This entry records what shipped at launch, not how the score works now.</p>
+      <p style="color:var(--ink-muted);margin-top:var(--s-2);font-size:13.5px;max-width:68ch">Readiness was rebuilt in v1.2, which took training load out of the score, v1.3 brought it back as a spike term rather than a measure of effort, and v1.6 took it out again for good. This entry records what shipped at launch, not how the score works now.</p>
     </div>
 
     <div class="release reveal">
@@ -229,6 +232,72 @@
         <li>Export My Data includes your structured endurance workouts and your meets</li>
         <li>Deleting your account tells you when it fails instead of reporting success, and clears linked services from the device</li>
         <li>Fixed a crash that could close the app when opening the endurance logger</li>
+      </ul>
+    </div>
+
+    <div class="release reveal">
+      <span class="release-version">v1.6</span>
+      <span class="release-date">Shipped &middot; December 2026</span>
+      <h2>A coach between sets, a score that holds all day, and cards worth posting.</h2>
+      <p class="release-intro">The largest release since launch. Most of it lands in the parts you touch every session: the resistance logger, the readiness score and the watch.</p>
+      <h3>Lifting</h3>
+      <ul>
+        <li><strong style="color:var(--ink)">A coach between sets:</strong> after each set the logger suggests the next one. The weight it suggests is capped by today's readiness, a planned deload or time away, so a comeback week does not start where you left off.</li>
+        <li><strong style="color:var(--ink)">Last time, next time:</strong> every session ends on a card that puts what you did against last time and tells you what to aim for next.</li>
+        <li><strong style="color:var(--ink)">Weekly volume, per muscle:</strong> sets for each muscle group against a weekly target, so you can see what is undertrained while there is still week left to fix it.</li>
+        <li><strong style="color:var(--ink)">Lifts that load an injury get flagged:</strong> log an injury, and a lift that works that area is flagged before you start it rather than after.</li>
+        <li><strong style="color:var(--ink)">Supersets:</strong> in the logger and in the template editor, with a rebuilt templates screen.</li>
+        <li><strong style="color:var(--ink)">Meet Day:</strong> a powerlifting meet planner, built on the attempt planning from 1.4.</li>
+        <li>Edit or delete a session and your PRs recalculate</li>
+        <li>Per-set RPE gets an Auto option, for when you would rather not rate every set</li>
+      </ul>
+      <h3>Sensei</h3>
+      <ul>
+        <li><strong style="color:var(--ink)">Sensei makes the change, not just the suggestion:</strong> ask it to swap an exercise or adjust a template and it does it.</li>
+        <li><strong style="color:var(--ink)">Sensei remembers older conversations:</strong> a summary of past chats carries forward, so you are not re-explaining a shoulder from three months ago.</li>
+        <li>An AI request that fails no longer counts against your daily allowance</li>
+      </ul>
+      <h3>Readiness</h3>
+      <ul>
+        <li><strong style="color:var(--ink)">Readiness is recovery, and only recovery:</strong> training load is out of the score entirely. It is your check-in, HRV, resting heart rate and sleep. How much you did still has its own ring.</li>
+        <li><strong style="color:var(--ink)">The morning score holds for the day:</strong> the number you planned around at breakfast is still the number at lunch.</li>
+        <li><strong style="color:var(--ink)">A provisional score while your sleep arrives:</strong> if last night has not reached Apple Health yet, you get a provisional score instead of nothing.</li>
+        <li><strong style="color:var(--ink)">Overnight readings only:</strong> HRV, breathing rate and blood oxygen come from the night, so a stressful afternoon does not leak into the next morning.</li>
+        <li>Coming back from time off cuts your volume less than it used to</li>
+      </ul>
+      <h3>Share Studio</h3>
+      <ul>
+        <li><strong style="color:var(--ink)">Cards made to post:</strong> Route, Skyline, Fight Tape and Hybrid Week, exported straight to Instagram Stories.</li>
+        <li><strong style="color:var(--ink)">Routes from Apple Health:</strong> a run recorded by another app brings its GPS route with it, so it can go on a Route card too.</li>
+        <li><strong style="color:var(--ink)">Milestones in every modality:</strong> not just lifting PRs.</li>
+      </ul>
+      <h3>Partners and the feed</h3>
+      <ul>
+        <li>Partner challenges end with a result when the week closes</li>
+        <li>Blocking someone also keeps them out of your partner invites and leaderboards</li>
+        <li>Reported posts go to review, and a post several people report is hidden until it has been looked at</li>
+      </ul>
+      <h3>Fighters</h3>
+      <ul>
+        <li>The combat logger, rebuilt</li>
+        <li>Daily guidance through a weight cut</li>
+      </ul>
+      <h3>Apple Watch</h3>
+      <ul>
+        <li>Sets you log on the watch reach your phone every time</li>
+        <li>Rides and swims started on the watch record as rides and swims</li>
+        <li>The current exercise no longer gets stuck mid-session</li>
+      </ul>
+      <h3>Faster and steadier</h3>
+      <ul>
+        <li><strong style="color:var(--ink)">Opens faster, scrolls smoother:</strong> the home screen, readiness chart, nutrition card and sport week do far less work every time they redraw.</li>
+        <li><strong style="color:var(--ink)">Edits made offline stick:</strong> they no longer lose out to an older copy on another device.</li>
+        <li><strong style="color:var(--ink)">If a session fails to save, you are told:</strong> one clear alert from every logger, instead of a session that quietly is not there.</li>
+        <li>An endurance workout is saved once, not twice, and existing duplicates are cleaned up</li>
+        <li>Custom endurance workout plans sync across your devices</li>
+        <li>Your weight unit applies everywhere in the app</li>
+        <li>Decimals type in your region's format, comma or point</li>
+        <li>Fixed hangs in the consistency card, readiness chart, imports, widgets and streaks, and several crashes, including one at launch</li>
       </ul>
     </div>
 
